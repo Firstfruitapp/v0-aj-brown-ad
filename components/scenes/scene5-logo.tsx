@@ -106,7 +106,7 @@ export default function Scene5Logo() {
             <p className="text-white/80 text-base font-sans italic text-center">
               &quot;One grape ain&apos;t gonna cut it. But this? This cuts different.&quot;
             </p>
-            <p className="text-[#e8c84a] text-sm font-black mt-1 text-center">— AJ Brown, #1 WR Philadelphia Eagles</p>
+            <p className="text-[#e8c84a] text-sm font-black mt-1 text-center">— AJ Brown, #11 WR Philadelphia Eagles</p>
           </div>
         </div>
       </div>

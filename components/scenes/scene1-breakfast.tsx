@@ -49,7 +49,7 @@ export default function Scene1Breakfast() {
       {/* Eagles watermark top right */}
       <div className={`absolute top-6 right-6 transition-all duration-500 delay-200 ${textVisible ? "opacity-100 translate-y-0" : "opacity-0 -translate-y-4"}`}>
         <div className="px-3 py-1.5 rounded-full bg-[#004c54]/80 border border-[#a5acaf]/40 backdrop-blur-sm">
-          <span className="text-[#a5acaf] text-xs font-black uppercase tracking-widest">#1 WR</span>
+          <span className="text-[#a5acaf] text-xs font-black uppercase tracking-widest">#11 WR</span>
         </div>
       </div>
 
