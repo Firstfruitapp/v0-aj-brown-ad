@@ -67,6 +67,15 @@ export default function Scene2Practice() {
         </div>
       </div>
 
+      {/* Jersey badge */}
+      <div className={`absolute top-6 right-6 transition-all duration-500 delay-100 ${textVisible ? "opacity-100 translate-y-0" : "opacity-0 -translate-y-4"}`}>
+        <div className="bg-[#004c54]/80 border border-[#a5acaf]/30 rounded-lg px-3 py-1.5 text-center backdrop-blur-sm">
+          <p className="text-[#a5acaf] text-[10px] font-black tracking-widest">A.J. BROWN</p>
+          <p className="text-white font-black text-xl leading-none">#11</p>
+          <p className="text-[#a5acaf] text-[10px] tracking-widest">WR · PHI</p>
+        </div>
+      </div>
+
       {/* Practice drill list */}
       <div className={`absolute top-16 left-6 right-6 transition-all duration-500 delay-300 ${textVisible ? "opacity-100" : "opacity-0"}`}>
         <div className="flex flex-col gap-1.5 max-w-xs">
