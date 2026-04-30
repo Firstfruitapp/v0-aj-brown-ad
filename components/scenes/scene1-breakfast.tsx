@@ -24,7 +24,7 @@ export default function Scene1Breakfast() {
         style={{ opacity: imgIn ? 1 : 0, transform: imgIn ? "scale(1)" : "scale(1.05)" }}
       >
         <Image
-          src="/images/scene1-breakfast.jpg"
+          src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/Gemini_Generated_Image_wz3oqtwz3oqtwz3o-dQxEBNxqsNPla9tvC70trBqVPrMTqR.png"
           alt="AJ Brown eating a tiny breakfast"
           fill
           className="object-cover object-center"
