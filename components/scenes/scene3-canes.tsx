@@ -43,7 +43,7 @@ export default function Scene3Canes() {
       {/* Background */}
       <div className={`absolute inset-0 transition-all duration-700 ${visible ? "opacity-100" : "opacity-0"}`}>
         <Image
-          src="/images/scene3-canes.jpg"
+          src="/images/scene3-canes-real.png"
           alt="AJ Brown at Raising Cane's register"
           fill
           className="object-cover object-center"
