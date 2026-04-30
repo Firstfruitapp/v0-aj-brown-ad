@@ -6,13 +6,15 @@ import Scene2Practice from "@/components/scenes/scene2-practice"
 import Scene3Canes from "@/components/scenes/scene3-canes"
 import Scene4Eating from "@/components/scenes/scene4-eating"
 import Scene5Logo from "@/components/scenes/scene5-logo"
+import Scene6Promo from "@/components/scenes/scene6-promo"
 
 const SCENES = [
   { id: 1, label: "Breakfast",  duration: 5000 },
   { id: 2, label: "Practice",   duration: 6000 },
   { id: 3, label: "Cane's",     duration: 6500 },
   { id: 4, label: "The Meal",   duration: 5000 },
-  { id: 5, label: "The Logo",   duration: 99999 },
+  { id: 5, label: "The Logo",   duration: 4000 },
+  { id: 6, label: "Promo",      duration: 99999 },
 ]
 
 export default function AdPage() {
@@ -97,6 +99,7 @@ export default function AdPage() {
           {started && currentScene === 2 && <Scene3Canes />}
           {started && currentScene === 3 && <Scene4Eating />}
           {started && currentScene === 4 && <Scene5Logo />}
+          {started && currentScene === 5 && <Scene6Promo />}
         </div>
 
         {/* ── Progress bar ── */}
@@ -218,9 +221,9 @@ function IntroScreen({ onStart }: { onStart: () => void }) {
           Watch the Ad
         </button>
 
-        {/* 5 scene pills */}
+        {/* 6 scene pills */}
         <div className="flex flex-wrap justify-center gap-2 mt-1">
-          {["Breakfast", "Practice", "Cane's", "The Meal", "Logo Reveal"].map((label) => (
+          {["Breakfast", "Practice", "Cane's", "The Meal", "Logo Reveal", "Promo"].map((label) => (
             <span
               key={label}
               className="text-white/30 text-[10px] font-mono uppercase tracking-wider border border-white/10 rounded-full px-2.5 py-0.5"
