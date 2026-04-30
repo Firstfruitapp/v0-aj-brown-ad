@@ -46,7 +46,7 @@ export default function Scene2Practice() {
         style={{ animation: shake ? "practiceShake 0.4s ease-in-out" : undefined }}
       >
         <Image
-          src="/images/scene2-practice.jpg"
+          src="/images/scene2-practice-real.avif"
           alt="AJ Brown at a grueling practice"
           fill
           className="object-cover object-center"
