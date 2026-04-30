@@ -24,16 +24,16 @@ export default function Scene5Logo() {
 
   return (
     <div className="relative w-full h-full overflow-hidden bg-[#b5121b] flex items-center justify-center">
-      {/* Animated bg */}
+      {/* Animated bg with AJ Brown */}
       <div className={`absolute inset-0 transition-all duration-700 ${bgVisible ? "opacity-100" : "opacity-0"}`}>
         <Image
-          src="/images/scene5-logo.jpg"
-          alt="Raising Cane's logo"
+          src="/images/scene5-aj-brown.jpg"
+          alt="AJ Brown with Phil-Cane Chicken Cheesesteak Meal"
           fill
           className="object-cover object-center"
           priority
         />
-        <div className="absolute inset-0 bg-[#b5121b]/80" />
+        <div className="absolute inset-0 bg-black/40" />
       </div>
 
       {/* Pulsing background circles */}
@@ -44,49 +44,18 @@ export default function Scene5Logo() {
       </div>
 
       {/* Center content */}
-      <div className="relative z-10 flex flex-col items-center gap-6 px-6 text-center">
-        {/* Cane's dog logo placeholder */}
-        <div
-          className={`transition-all duration-700 ${logoVisible ? "opacity-100 scale-100" : "opacity-0 scale-50"}`}
-        >
-          {/* Cane's logo SVG illustration */}
-          <div className="flex flex-col items-center gap-2">
-            <div className="w-28 h-28 rounded-full bg-[#e8c84a] flex items-center justify-center shadow-2xl border-4 border-white">
-              <svg viewBox="0 0 100 100" className="w-20 h-20" aria-label="Raising Cane's dog mascot">
-                {/* Simple cartoon dog face */}
-                <circle cx="50" cy="50" r="42" fill="#c8860a" />
-                <circle cx="50" cy="56" r="28" fill="#e8c84a" />
-                {/* Ears */}
-                <ellipse cx="24" cy="34" rx="13" ry="18" fill="#c8860a" transform="rotate(-20 24 34)" />
-                <ellipse cx="76" cy="34" rx="13" ry="18" fill="#c8860a" transform="rotate(20 76 34)" />
-                {/* Eyes */}
-                <circle cx="38" cy="46" r="6" fill="white" />
-                <circle cx="62" cy="46" r="6" fill="white" />
-                <circle cx="39" cy="47" r="3.5" fill="#1a0a0a" />
-                <circle cx="63" cy="47" r="3.5" fill="#1a0a0a" />
-                <circle cx="40" cy="45.5" r="1" fill="white" />
-                <circle cx="64" cy="45.5" r="1" fill="white" />
-                {/* Nose */}
-                <ellipse cx="50" cy="60" rx="8" ry="5" fill="#1a0a0a" />
-                <ellipse cx="50" cy="58.5" rx="3" ry="1.5" fill="#c8860a" />
-                {/* Smile */}
-                <path d="M38 68 Q50 78 62 68" stroke="#1a0a0a" strokeWidth="2.5" fill="none" strokeLinecap="round" />
-                {/* Tongue */}
-                <ellipse cx="50" cy="74" rx="8" ry="6" fill="#b5121b" />
-                <line x1="50" y1="70" x2="50" y2="80" stroke="#8a0d14" strokeWidth="1.5" />
-              </svg>
-            </div>
-          </div>
-        </div>
+      <div className="relative z-10 flex flex-col items-center gap-6 px-6 text-center justify-end h-full pb-12">
+        {/* Cane's logo - hidden */}
+        <div className="hidden"></div>
 
         {/* Brand name */}
         <div className={`transition-all duration-700 ${logoVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-6"}`}>
-          <div className="flex flex-col items-center gap-1">
-            <span className="text-white/60 text-sm font-bold uppercase tracking-[0.3em] font-sans">Raising</span>
-            <h1 className="text-[#e8c84a] text-6xl md:text-8xl font-black uppercase tracking-tighter leading-none" style={{ fontFamily: "Impact, sans-serif", textShadow: "3px 3px 0px #8a0d14" }}>
+          <div className="flex flex-col items-center gap-2">
+            <span className="text-[#e8c84a] text-sm font-bold uppercase tracking-[0.3em] font-sans">Raising</span>
+            <h1 className="text-white text-5xl md:text-7xl font-black uppercase tracking-tighter leading-none" style={{ fontFamily: "Impact, sans-serif", textShadow: "2px 2px 8px rgba(0,0,0,0.8)" }}>
               CANE&apos;S
             </h1>
-            <span className="text-white/60 text-sm font-bold uppercase tracking-[0.3em] font-sans">Chicken Fingers</span>
+            <span className="text-[#e8c84a] text-sm font-bold uppercase tracking-[0.3em] font-sans">Chicken Fingers</span>
           </div>
         </div>
 
@@ -100,10 +69,10 @@ export default function Scene5Logo() {
           <p className="text-white/70 text-sm mt-2 font-sans">Only in Philly. Only from Cane&apos;s.</p>
         </div>
 
-        {/* AJ Quote */}
+        {/* AJ Quote with backdrop */}
         <div className={`transition-all duration-700 delay-200 ${finalVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-4"}`}>
-          <div className="border border-[#e8c84a]/40 rounded-xl px-6 py-3 max-w-sm">
-            <p className="text-white/80 text-base font-sans italic text-center">
+          <div className="border border-[#e8c84a]/60 rounded-xl px-6 py-3 max-w-sm bg-black/50 backdrop-blur-sm">
+            <p className="text-white text-base font-sans text-center">
               &quot;One grape ain&apos;t gonna cut it. But this? This cuts different.&quot;
             </p>
             <p className="text-[#e8c84a] text-sm font-black mt-1 text-center">— AJ Brown, #11 WR Philadelphia Eagles</p>
