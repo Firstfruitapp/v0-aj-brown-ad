@@ -27,8 +27,8 @@ export default function Scene5Logo() {
       {/* Animated bg with AJ Brown */}
       <div className={`absolute inset-0 transition-all duration-700 ${bgVisible ? "opacity-100" : "opacity-0"}`}>
         <Image
-          src="/images/scene5-aj-brown.jpg"
-          alt="AJ Brown with Phil-Cane Chicken Cheesesteak Meal"
+          src="/images/scene5-aj-brown-real.png"
+          alt="AJ Brown with Phil-Cane Chicken Cheesesteak Meal at Raising Cane's Philadelphia"
           fill
           className="object-cover object-center"
           priority
