@@ -17,23 +17,24 @@ export default function Scene3Canes() {
     const t3 = setTimeout(() => setBubbleVisible(true), 1400)
     const t4 = setTimeout(() => setOrderVisible(true), 2400)
 
-    // Typewriter for meal name
+    // Typewriter for meal name — starts after 2.7s, types at 60ms per char
     let i = 0
-    const typeInterval = setInterval(() => {
-      if (i <= fullText.length) {
-        setTypedText(fullText.slice(0, i))
+    const typeTimeout = setTimeout(() => {
+      const typeInterval = setInterval(() => {
         i++
-      } else {
-        clearInterval(typeInterval)
-      }
-    }, 2700 + 60)
+        setTypedText(fullText.slice(0, i))
+        if (i >= fullText.length) clearInterval(typeInterval)
+      }, 60)
+      // store so we can clean up
+      ;(typeTimeout as unknown as { _inner: ReturnType<typeof setInterval> })._inner = typeInterval
+    }, 2700)
 
     return () => {
       clearTimeout(t1)
       clearTimeout(t2)
       clearTimeout(t3)
       clearTimeout(t4)
-      clearInterval(typeInterval)
+      clearTimeout(typeTimeout)
     }
   }, [])
 

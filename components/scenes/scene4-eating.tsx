@@ -36,7 +36,7 @@ export default function Scene4Eating() {
       {/* Background image */}
       <div className={`absolute inset-0 transition-all duration-700 ${visible ? "opacity-100" : "opacity-0"}`}>
         <Image
-          src="/images/scene4-eating.jpg"
+          src="/images/scene4-meal.jpg"
           alt="AJ Brown eating the Phil-Cane Chicken Cheesesteak Meal"
           fill
           className="object-cover object-center"

@@ -4,9 +4,13 @@
 @custom-variant dark (&:is(.dark *));
 
 :root {
-  /* Eagles green / Cane's red-gold palette */
-  --background: oklch(0.08 0 0);
+  /* Eagles midnight green + Cane's red/gold palette */
+  --background: oklch(0.07 0.015 160);
   --foreground: oklch(0.98 0 0);
+  --eagles-green: oklch(0.32 0.12 163);
+  --canes-red: oklch(0.50 0.22 27);
+  --canes-yellow: oklch(0.85 0.18 85);
+  --accent-gold: oklch(0.78 0.16 80);
   --card: oklch(1 0 0);
   --card-foreground: oklch(0.145 0 0);
   --popover: oklch(1 0 0);
